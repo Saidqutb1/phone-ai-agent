@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "chatbotAI",
+  "project_id": "7a864ba9-4494-400d-8657-71c20d9d1843"
+}
