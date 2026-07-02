@@ -1,5 +1,18 @@
-
-# Beads / Dolt files (added by bd init)
-.dolt/
-*.db
-.beads-credential-key
+.env
+.venv
+.venv/
+.beads/embeddeddolt/
+__pycache__/
+*.py[cod]
+*.sqlite3
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+build/
+dist/
+*.egg-info/
+.DS_Store
+postgres_data/
+uv.lock.bak

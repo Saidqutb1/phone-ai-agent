@@ -1,4 +1,4 @@
 repos:
   primary: "."
-  additional:
-    - "/home/saidqutb/.beads-planning"
+
+routing.mode: "local"
